@@ -5,5 +5,7 @@ class Main{
 
         System.out.println("Maximale Zahl: " + zahlen.maxZahl(array));
         System.out.println("Minimale Zahl: " + zahlen.minZahl(array));
+        System.out.println("Maximale Summe: " + zahlen.maxSumme(array));
+        System.out.println("Minimale Summe: " + zahlen.minSumme(array));
     }
 }
