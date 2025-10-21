@@ -18,22 +18,4 @@ public class Zahlen {
         }
         return min;
     }
-
-    public int maxSumme(int[] zahlen) {
-        int summe = 0;
-        int min = minZahl(zahlen);
-        for (int zahl : zahlen) {
-            summe += zahl;
-        }
-        return summe - min;
-    }
-
-    public int minSumme(int[] zahlen) {
-        int summe = 0;
-        int max = maxZahl(zahlen);
-        for (int zahl : zahlen) {
-            summe += zahl;
-        }
-        return summe - max;
-    }
 }
